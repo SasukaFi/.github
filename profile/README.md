@@ -48,4 +48,4 @@ Three features. All working. That's the whole pitch.
 
 ---
 
-[Play Sasuka](https://sasuka.fi) | [Build Games 2026](https://build.avax.network/build-games)
+[Play Sasuka](https://sasuka.vercel.app/) | [Build Games 2026](https://build.avax.network/build-games)
